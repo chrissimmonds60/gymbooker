@@ -3,90 +3,20 @@
 🔐 Navigating to login page...
 ✅ Login successful.
 📅 Navigating to timetable for wimbledon (wimbledon-worple-road)
-📦 Found 13 classes for wimbledon
+📦 Found 2 classes for wimbledon
 📅 Navigating to timetable for bank (bank)
-📦 Found 10 classes for bank
+📦 Found 3 classes for bank
 📅 Navigating to timetable for walbrook (walbrook)
-📦 Found 6 classes for walbrook
+📦 Found 4 classes for walbrook
 📅 Navigating to timetable for moorgate (moorgate)
-📦 Found 15 classes for moorgate
+📦 Found 6 classes for moorgate
 📅 Navigating to timetable for aldersgate (aldersgate)
-📦 Found 7 classes for aldersgate
+📦 Found 5 classes for aldersgate
 [
   {
     "club": "wimbledon",
-    "time": "07:00 - 07:45",
-    "title": "strength and conditioning",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "07:15 - 08:00",
-    "title": "reformer align",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "08:15 - 09:00",
-    "title": "reformer align",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "09:15 - 10:00",
-    "title": "reformer align",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "09:30 - 10:15",
-    "title": "lift club",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "09:45 - 10:30",
-    "title": "aqua",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "09:45 - 10:45",
-    "title": "yoga flow",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "10:15 - 11:00",
-    "title": "reformer recovery",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
     "time": "10:30 - 11:15",
-    "title": "strength and conditioning",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "11:15 - 12:00",
-    "title": "pilates align",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "wimbledon",
-    "time": "11:15 - 12:00",
-    "title": "reformer align",
+    "title": "lift club",
     "clubId": "408",
     "classId": "unknown"
   },
@@ -98,48 +28,6 @@
     "classId": "unknown"
   },
   {
-    "club": "wimbledon",
-    "time": "12:15 - 13:00",
-    "title": "reformer align",
-    "clubId": "408",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "06:15 - 07:00",
-    "title": "reformer align",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "07:00 - 07:45",
-    "title": "cycle tempo",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "07:15 - 08:00",
-    "title": "reformer athletic",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "07:15 - 08:00",
-    "title": "strength and conditioning",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "08:15 - 09:00",
-    "title": "reformer align",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
     "club": "bank",
     "time": "11:15 - 12:00",
     "title": "reformer align",
@@ -149,7 +37,7 @@
   {
     "club": "bank",
     "time": "12:15 - 13:00",
-    "title": "reformer athletic",
+    "title": "reformer align",
     "clubId": "29",
     "classId": "unknown"
   },
@@ -161,37 +49,9 @@
     "classId": "unknown"
   },
   {
-    "club": "bank",
-    "time": "12:45 - 13:15",
-    "title": "breathwork energise - workshop",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
-    "club": "bank",
-    "time": "13:15 - 14:00",
-    "title": "reformer athletic",
-    "clubId": "29",
-    "classId": "unknown"
-  },
-  {
     "club": "walbrook",
-    "time": "06:30 - 07:15",
-    "title": "reformer align",
-    "clubId": "953",
-    "classId": "unknown"
-  },
-  {
-    "club": "walbrook",
-    "time": "07:30 - 08:15",
-    "title": "reformer athletic",
-    "clubId": "953",
-    "classId": "unknown"
-  },
-  {
-    "club": "walbrook",
-    "time": "08:30 - 09:15",
-    "title": "reformer align",
+    "time": "12:15 - 13:00",
+    "title": "boxing bag work",
     "clubId": "953",
     "classId": "unknown"
   },
@@ -218,57 +78,8 @@
   },
   {
     "club": "moorgate",
-    "time": "06:45 - 07:30",
-    "title": "reformer align",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "07:00 - 07:45",
-    "title": "lift club",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "07:00 - 07:45",
-    "title": "strength and conditioning",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "07:30 - 08:15",
-    "title": "yoga align",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "07:45 - 08:30",
-    "title": "reformer align",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "07:45 - 08:30",
-    "title": "swim club",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "08:45 - 09:30",
-    "title": "reformer align",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
     "time": "10:15 - 11:00",
-    "title": "reformer align",
+    "title": "reformer athletic",
     "clubId": "59",
     "classId": "unknown"
   },
@@ -282,13 +93,6 @@
   {
     "club": "moorgate",
     "time": "12:15 - 13:00",
-    "title": "cycle power",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "12:15 - 13:00",
     "title": "lift club",
     "clubId": "59",
     "classId": "unknown"
@@ -296,42 +100,35 @@
   {
     "club": "moorgate",
     "time": "12:15 - 13:00",
-    "title": "reformer athletic",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "12:15 - 13:00",
-    "title": "strength and conditioning",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "13:15 - 14:00",
-    "title": "bodypump™",
-    "clubId": "59",
-    "classId": "unknown"
-  },
-  {
-    "club": "moorgate",
-    "time": "13:15 - 14:00",
     "title": "reformer align",
     "clubId": "59",
     "classId": "unknown"
   },
   {
-    "club": "aldersgate",
-    "time": "08:15 - 09:00",
+    "club": "moorgate",
+    "time": "12:15 - 13:00",
     "title": "strength and conditioning",
-    "clubId": "76",
+    "clubId": "59",
+    "classId": "unknown"
+  },
+  {
+    "club": "moorgate",
+    "time": "12:15 - 13:00",
+    "title": "yoga align",
+    "clubId": "59",
     "classId": "unknown"
   },
   {
     "club": "aldersgate",
     "time": "12:15 - 13:00",
-    "title": "cycle tempo",
+    "title": "lift club",
+    "clubId": "76",
+    "classId": "unknown"
+  },
+  {
+    "club": "aldersgate",
+    "time": "12:15 - 12:45",
+    "title": "pilates express",
     "clubId": "76",
     "classId": "unknown"
   },
@@ -344,22 +141,8 @@
   },
   {
     "club": "aldersgate",
-    "time": "12:15 - 13:00",
-    "title": "sound bath",
-    "clubId": "76",
-    "classId": "unknown"
-  },
-  {
-    "club": "aldersgate",
-    "time": "12:15 - 13:00",
-    "title": "strength and conditioning",
-    "clubId": "76",
-    "classId": "unknown"
-  },
-  {
-    "club": "aldersgate",
-    "time": "13:15 - 14:00",
-    "title": "lift club",
+    "time": "13:00 - 13:45",
+    "title": "pilates foundations",
     "clubId": "76",
     "classId": "unknown"
   },
